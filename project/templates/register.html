@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+{% extends 'base.html' %}
+{% block container %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register here</title>
+</head>
+
+
+
+
+<center>
+
+
+<body>
+<h1>Register here please</h1>
+
+<form method="post">
+    {{form.as_p}}
+    {% csrf_token %}
+<a href="/thankyou.html/">
+         <input type="submit"  class="btn btn-primary" value="SUBMIT">
+     </a>
+
+</form>
+ </center>
+</body>
+</html>
+
+{% endblock %}

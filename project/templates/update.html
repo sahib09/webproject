@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+{% extends 'base.html'%}
+{%block container%}
+<h1>Employee Create Form</h1>
+<!DOCTYPE html>
+<form method="POST">
+{% csrf_token %}
+First Name:<input type="text" name="first_Name" value="{{obj.first_Name}}">
+<p></p>
+Last Name :<input type="text" name="last_name" value="{{obj.last_name}}">
+    <p></p>
+Email ID :<input type="text" name="email_id" value="{{obj.email_id}}">
+    <p></p>
+ Mobile_no: <input type="text" name="mobile_no" value="{{obj.mobile_no}}" >
+    <p></p>
+<input type="submit"class ="btn btn-sucess btn-lg"value="Update Record">
+</form>
+</body>
+</html>
+{%endblock%}
+
+
+
+first_Name = models.CharField(max_length=50)
+    last_name = models.CharField(max_length=30)
+    email_id = models.EmailField()
+    mobile_no = models.IntegerField()

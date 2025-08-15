@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+{% extends 'base.html'%}
+{%block container%}
+<center>
+<h1>Employee Data </h1><hr>
+<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 5px;
+  text-align: left;
+}
+
+</style>
+<table border='2'>
+    <thead>
+
+    <th>Name </th>
+    <th>age</th>
+    <th>rollno</th>
+    <th>std</th>
+    <th>gender</th>
+    </thead>
+    {% for emp1 in record %}
+    <tr>
+
+        <td>{{emp1.first_Name}}</td>
+        <td>{{emp1.last_name}}</td>
+        <td>{{emp1.email_id}}</td>
+        <td>{{emp1.mobile_no}}</td>
+
+
+        <td><a href="update/{{emp1.id}}">Update</a> <a href="delete/{{emp1.id}}">Delete</a></td>
+
+    </tr>
+    {%endfor%}
+</table><br><br><br>
+    <a href="/reg/" class="btn btn-primary btn-lg">Insert New Employee</a>
+</center>
+{%endblock%}
+
+</html>

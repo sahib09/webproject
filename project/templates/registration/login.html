@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+{% extends 'base.html'%}
+{%block container%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<center>
+<body>
+<form method="post">
+<h1>Login here please</h1>
+{{form.as_p}}
+{% csrf_token %}
+  <input type="submit">
+
+  </form>
+</body>
+    </center>
+</html>
+{% endblock %}
